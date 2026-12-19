@@ -20,7 +20,7 @@ Each folder has an `assumptions.txt` explaining the choices I made and why.
 ## Setup
 
 ```bash
-pip install requests matplotlib
+pip install -r requirements.txt
 ```
 
 ## Running the tasks
