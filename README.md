@@ -67,3 +67,17 @@ users in `users.db`.
 ## Tech used
 
 Python 3, requests, sqlite3, csv, matplotlib
+
+
+## 📄 Full Assignment Responses
+
+All answers (Problem Statement 1, Assignment 2 and Assignment 3) are in
+[Shantika_Subhash_Naik.pdf](Shantika_Subhash_Naik.pdf).
+
+| Question | Answer |
+|---|---|
+| 1.1 – 1.3 | Code in the `task1_books`, `task2_scores`, `task3_csv` folders |
+| 1.4 Most complex Python code | https://github.com/Shantika123/Predective-System-for-Student-Stress-Health |
+| 1.5 Most complex database code | https://github.com/Shantika123/Threat-Monitoring-System |
+| 2.1 – 2.3 LLM, chatbot architecture, vector databases | See the PDF |
+| Assignment 3 – Project I'm proud of | https://github.com/Shantika123/Jarvis_AI_Assistant |
